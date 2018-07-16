@@ -1,5 +1,15 @@
 # test Moxygen output in GitHub
 
-- TODO: add demo [MD](https://github.com/coupdair/moxygen/tree/master/example) example files
+## clone
 
-- clone: `git clone git@github.com:/coupdair/moxygen.wiki.git`
+- `git clone git@github.com:/coupdair/moxygen.git`
+- `git clone git@github.com:/coupdair/moxygen.wiki.git`
+
+~~~{bash}
+ls moxygen/example/doc/
+api-bicycle.md  api-mountainbike.md  api-racingbike.md
+~~~
+
+## add MarkDown files
+
+- TODO: add demo [MD](https://github.com/coupdair/moxygen/tree/master/example) example files
