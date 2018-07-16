@@ -12,4 +12,10 @@ api-bicycle.md  api-mountainbike.md  api-racingbike.md
 
 ## add MarkDown files
 
-- TODO: add demo [MD](https://github.com/coupdair/moxygen/tree/master/example) example files
+- add demo [MD](https://github.com/coupdair/moxygen/tree/master/example) example files:
+
+~~~{bash}
+cp -p moxygen/example/doc/* moxygen.wiki/
+cd moxygen.wiki/
+git add *.md
+~~~
