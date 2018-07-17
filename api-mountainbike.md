@@ -14,6 +14,7 @@ Mountain bike module contains the `MountainBike` class. Mountain bikes are a kin
 class transport::MountainBike
   : public transport::Bicycle
 ```  
+---------------------------------------
 
 Mountain bike implementation of a `[Bicycle](#classtransport_1_1Bicycle)`.
 
