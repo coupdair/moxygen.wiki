@@ -17,7 +17,7 @@ class transport::MountainBike
 
 Mountain bike implementation of a `[Bicycle](#classtransport_1_1Bicycle)`.
 
-[MountainBike](#classtransport_1_1MountainBike) is an implementation of a [Bicycle](#classtransport_1_1Bicycle) providing a bike for cycling on rough terrain. Mountain bikes are pretty cool because they have stuff like **Suspension** (and you can even adjust it using SetSuspension). If you're looking for a bike for use on the road, you might be better off using a [RacingBike](#classtransport_1_1RacingBike) though.
+[MountainBike](api-mountainbike) is an implementation of a [Bicycle](api-bicycle) providing a bike for cycling on rough terrain. Mountain bikes are pretty cool because they have stuff like **Suspension** (and you can even adjust it using SetSuspension). If you're looking for a bike for use on the road, you might be better off using a [RacingBike](api-racingbike) though.
 
 ## Summary
 
