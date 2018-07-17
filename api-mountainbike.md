@@ -29,6 +29,8 @@ Mountain bike implementation of a `[Bicycle](#classtransport_1_1Bicycle)`.
 
 ## Members
 
+<h1 id="choose">choose</h1>
+
 #### `public bool `[`SetSuspension`](#classtransport_1_1MountainBike_1a04caecd7e5ff7572b6ac1dc283510301)`(double stiffness)` {#classtransport_1_1MountainBike_1a04caecd7e5ff7572b6ac1dc283510301}
 
 Set suspension stiffness.  the suspension stiffness.
